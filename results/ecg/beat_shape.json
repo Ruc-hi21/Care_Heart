@@ -1,0 +1,12 @@
+{
+ "N": {
+  "beats": 90068,
+  "median_width_ms": 24.0,
+  "median_height_mV": 1.542222499847412
+ },
+ "V": {
+  "beats": 7008,
+  "median_width_ms": 64.0,
+  "median_height_mV": 1.7243553400039673
+ }
+}

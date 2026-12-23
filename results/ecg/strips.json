@@ -1,0 +1,62 @@
+{
+ "105": {
+  "hit": 3,
+  "false": 0,
+  "missed": 0,
+  "beats": 42
+ },
+ "200": {
+  "hit": 15,
+  "false": 5,
+  "missed": 0,
+  "beats": 42
+ },
+ "202": {
+  "hit": 4,
+  "false": 0,
+  "missed": 0,
+  "beats": 32
+ },
+ "210": {
+  "hit": 3,
+  "false": 14,
+  "missed": 0,
+  "beats": 44
+ },
+ "213": {
+  "hit": 19,
+  "false": 7,
+  "missed": 4,
+  "beats": 55
+ },
+ "214": {
+  "hit": 5,
+  "false": 28,
+  "missed": 0,
+  "beats": 39
+ },
+ "219": {
+  "hit": 3,
+  "false": 23,
+  "missed": 0,
+  "beats": 40
+ },
+ "221": {
+  "hit": 6,
+  "false": 0,
+  "missed": 0,
+  "beats": 39
+ },
+ "228": {
+  "hit": 5,
+  "false": 0,
+  "missed": 0,
+  "beats": 36
+ },
+ "233": {
+  "hit": 13,
+  "false": 30,
+  "missed": 0,
+  "beats": 53
+ }
+}
